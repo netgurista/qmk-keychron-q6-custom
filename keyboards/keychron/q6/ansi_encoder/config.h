@@ -32,4 +32,10 @@
 #define CAPS_LOCK_LED_INDEX 61
 
 /* Enable NUM_LOCK_LED_INDEX */
-// #define NUM_LOCK_LED_INDEX 37
+#define NUM_LOCK_LED_INDEX 37
+
+/* Enable INSERT_LED_INDEX ? Might be wrong .. */
+#define INSERT_LED_INDEX 34
+
+/* Other Key Indices */
+// If you feel like it ..
